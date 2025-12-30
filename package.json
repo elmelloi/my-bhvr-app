@@ -39,6 +39,10 @@
     "typescript": "^5.7.3"
   },
   "dependencies": {
+    "@ant-design/x": "^2.1.1",
+    "@ant-design/x-markdown": "^2.1.2",
+    "@ant-design/x-sdk": "^2.1.2",
+    "antd-style": "^4.1.0",
     "hono": "^4.10.6"
   }
 }
